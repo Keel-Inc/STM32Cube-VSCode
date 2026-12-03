@@ -26,3 +26,9 @@ EWARM
 MDK-ARM
 STM32CubeIDE
 .mxproject
+
+# CMake ExternalProject output
+Appli/tmp/
+Boot/tmp/
+Appli/Src/*-stamp/
+Boot/Src/*-stamp/
